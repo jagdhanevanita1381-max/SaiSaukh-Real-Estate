@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1, h2, h3, .font-serif-luxury {
+    font-family: 'Cinzel', 'Noto Sans Devanagari', Georgia, serif;
+  }
+}
+
+/* Custom Gold & Navy Utilities */
+.bg-deep-navy {
+  background-color: #06152E;
+}
+
+.bg-midnight-navy {
+  background-color: #03101F;
+}
+
+.bg-emerald-green {
+  background-color: #064E45;
+}
+
+.bg-deep-green {
+  background-color: #003D35;
+}
+
+.text-luxury-gold {
+  color: #C9A227;
+}
+
+.text-bright-gold {
+  color: #F4C430;
+}
+
+.bg-luxury-gold {
+  background-color: #C9A227;
+}
+
+.bg-bright-gold {
+  background-color: #F4C430;
+}
+
+.border-luxury-gold {
+  border-color: #C9A227;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #F4C430 0%, #C9A227 50%, #E6BF35 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #F4C430 0%, #C9A227 100%);
+}
+
+.gold-gradient-border {
+  border-image: linear-gradient(to bottom right, #F4C430, #C9A227, #8F6F16) 1;
+}
+
+.luxury-card-shadow {
+  box-shadow: 0 10px 30px -10px rgba(6, 21, 46, 0.5), 0 0 1px 1px rgba(201, 162, 39, 0.15);
+}
+
+.luxury-glow {
+  box-shadow: 0 0 25px -5px rgba(244, 196, 48, 0.3);
+}
+
+/* Hide scrollbar for clean horizontal scrolls */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

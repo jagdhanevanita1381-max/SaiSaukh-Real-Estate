@@ -1,0 +1,8 @@
+{
+  "name": "Sai Sukh Land Developers",
+  "description": "Official real estate website and owner admin panel for Sai Sukh Land Developers featuring premium plotted developments, interactive plot viewer, site visit bookings, Marathi language support, and dynamic content management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
